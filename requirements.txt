@@ -1,0 +1,9 @@
+google-genai
+pandas
+sqlalchemy
+pymysql
+python-dotenv
+requests
+beautifulsoup4
+python-pptx
+matplotlib

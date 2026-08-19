@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# Outputs
+*.png
+*.pptx
+*.pdf
+
+# OS
+.DS_Store
